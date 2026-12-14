@@ -1,6 +1,6 @@
 {
   "source": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
-  "generated_at": "2026-10-19T04:01:20Z",
+  "generated_at": "2026-12-14T13:19:02Z",
   "count": 41,
   "regions": [
     {
@@ -367,6 +367,17 @@
       "lng": -46.6333
     },
     {
+      "code": "sa-west-1",
+      "name": "South America (Chile)",
+      "continent": "South America",
+      "partition": "aws",
+      "available": true,
+      "availability_zones": 3,
+      "launched": 2026,
+      "lat": -33.4489,
+      "lng": -70.6693
+    },
+    {
       "code": "us-east-1",
       "name": "US East (Northern Virginia)",
       "continent": "North America",
@@ -442,17 +453,6 @@
       "launched": null,
       "lat": 24.7136,
       "lng": 46.6753
-    },
-    {
-      "code": null,
-      "name": "South America (Chile)",
-      "continent": "South America",
-      "partition": null,
-      "available": false,
-      "availability_zones": 0,
-      "launched": null,
-      "lat": -33.4489,
-      "lng": -70.6693
     }
   ]
 }
